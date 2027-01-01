@@ -1,10 +1,10 @@
 module github.com/sethvargo/go-redisstore
 
-go 1.17
+go 1.27
+
+toolchain go1.27.5
 
 require (
-	github.com/gomodule/redigo v1.8.9
-	github.com/sethvargo/go-limiter v0.7.2
+	github.com/gomodule/redigo v1.9.3
+	github.com/sethvargo/go-limiter v1.2.0
 )
-
-require github.com/stretchr/testify v1.8.1 // indirect
