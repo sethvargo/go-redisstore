@@ -1,3 +1,5 @@
+version: '2'
+
 run:
   # default: ''
   modules-download-mode: 'readonly'
@@ -7,52 +9,46 @@ run:
 
 linters:
   enable:
-  - 'asasalint'
-  - 'asciicheck'
-  - 'bidichk'
-  - 'bodyclose'
-  - 'containedctx'
-  - 'depguard'
-  - 'durationcheck'
-  - 'errcheck'
-  - 'errchkjson'
-  - 'errname'
-  - 'errorlint'
-  - 'errorlint'
-  - 'exportloopref'
-  - 'gofmt'
-  - 'gofumpt'
-  - 'goheader'
-  - 'goimports'
-  - 'gomodguard'
-  - 'goprintffuncname'
-  - 'gosec'
-  - 'gosimple'
-  - 'govet'
-  - 'importas'
-  - 'ineffassign'
-  - 'ireturn'
-  - 'makezero'
-  - 'misspell'
-  - 'noctx'
-  - 'noctx'
-  - 'paralleltest'
-  - 'prealloc'
-  - 'predeclared'
-  - 'revive'
-  - 'sqlclosecheck'
-  - 'staticcheck'
-  - 'stylecheck'
-  - 'thelper'
-  - 'typecheck'
-  - 'unconvert'
-  - 'unused'
-  - 'whitespace'
+    - 'asasalint'
+    - 'asciicheck'
+    - 'bidichk'
+    - 'bodyclose'
+    - 'containedctx'
+    - 'depguard'
+    - 'durationcheck'
+    - 'errcheck'
+    - 'errchkjson'
+    - 'errname'
+    - 'errorlint'
+    - 'goheader'
+    - 'gomodguard'
+    - 'goprintffuncname'
+    - 'gosec'
+    - 'govet'
+    - 'importas'
+    - 'ineffassign'
+    - 'ireturn'
+    - 'makezero'
+    - 'misspell'
+    - 'noctx'
+    - 'paralleltest'
+    - 'prealloc'
+    - 'predeclared'
+    - 'revive'
+    - 'sqlclosecheck'
+    - 'staticcheck'
+    - 'thelper'
+    - 'unconvert'
+    - 'unused'
+    - 'whitespace'
+
+formatters:
+  enable:
+    - 'gofmt'
+    - 'gofumpt'
+    - 'goimports'
 
 issues:
-  # default: []
-  exclude:
-
   # default: 50
   max-issues-per-linter: 0
 
@@ -61,4 +57,4 @@ issues:
 
 severity:
   # default: ''
-  default-severity: 'error'
+  default: 'error'
